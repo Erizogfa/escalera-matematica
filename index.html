@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main-card">
+        <img src="img/imagenescalera.jpeg" alt="Escalera matematica" style="width: 300px; margin-bottom: 10px;">
+        <h1>Escalera matematica</h1>
+    
+        <div class="inputs">
+            <input type="number" id="num1" placeholder="Núm 1">
+            <select id="op">
+                <option value="suma">+</option>
+                <option value="resta">−</option>
+                <option value="mult">×</option>
+                <option value="div">÷</option>
+            </select>
+            <input type="number" id="num2" placeholder="Núm 2">
+        </div>
+        <button onclick="procesar()">Calcular con Procedimiento</button>
+
+        <div id="notebook" class="hidden">
+            <div id="canvas" class="math-grid"></div>
+            <div id="explanation" class="explanation"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
